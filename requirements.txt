@@ -1,0 +1,19 @@
+# Core data + ML stack for the lead-scoring project
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.5
+matplotlib>=3.8
+seaborn>=0.13
+
+# Model persistence
+joblib>=1.4
+
+# Model interpretation (Milestone 6)
+shap>=0.45
+
+# Scoring API (Milestone 7)
+fastapi>=0.110
+uvicorn>=0.29
+
+# Notebooks (Milestone 2 onward)
+jupyter>=1.0
